@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 900" font-family="ui-monospace, monospace" font-size="13">
+  <!-- Low-fidelity wireframe of the DukaPay landing hero, redrawn for this case study -->
+  <rect width="1440" height="900" fill="#f3f5f7"/>
+  <g fill="none" stroke="#c9ced6" stroke-width="1">
+    <path d="M0 720H1440M0 760H1440M0 810H1440M0 870H1440"/>
+    <path d="M720 720V900M520 720 380 900M920 720 1060 900M320 720 40 900M1120 720 1400 900"/>
+  </g>
+  <!-- nav -->
+  <rect x="72" y="22" width="32" height="32" rx="6" fill="#aab1bc"/>
+  <rect x="114" y="30" width="94" height="16" rx="3" fill="#c3c9d1"/>
+  <g fill="#c3c9d1"><rect x="523" y="31" width="54" height="12" rx="3"/><rect x="614" y="31" width="40" height="12" rx="3"/><rect x="689" y="31" width="38" height="12" rx="3"/><rect x="763" y="31" width="68" height="12" rx="3"/></g>
+  <rect x="1145" y="18" width="68" height="40" rx="8" fill="none" stroke="#aab1bc" stroke-width="1.5"/>
+  <rect x="1225" y="18" width="143" height="40" rx="8" fill="none" stroke="#aab1bc" stroke-width="1.5"/>
+  <rect x="1250" y="32" width="93" height="12" rx="3" fill="#c3c9d1"/>
+  <path d="M72 75.5H1368" stroke="#d3d8de"/>
+  <!-- headline -->
+  <g fill="#9aa2ae"><rect x="72" y="250" width="445" height="58" rx="6"/><rect x="72" y="325" width="512" height="58" rx="6"/><rect x="72" y="400" width="490" height="58" rx="6"/><rect x="72" y="475" width="318" height="58" rx="6"/></g>
+  <text x="72" y="232" fill="#7b8491">H1 · value proposition, 4 lines max</text>
+  <g fill="#c3c9d1"><rect x="72" y="570" width="530" height="16" rx="3"/><rect x="72" y="602" width="285" height="16" rx="3"/></g>
+  <!-- CTAs -->
+  <rect x="72" y="658" width="208" height="52" rx="8" fill="#7b8491"/>
+  <rect x="96" y="678" width="160" height="12" rx="3" fill="#e4e7eb"/>
+  <rect x="292" y="658" width="151" height="52" rx="8" fill="none" stroke="#7b8491" stroke-width="1.5"/>
+  <rect x="316" y="678" width="103" height="12" rx="3" fill="#c3c9d1"/>
+  <circle cx="76" cy="750" r="4" fill="#9aa2ae"/><rect x="90" y="744" width="152" height="12" rx="3" fill="#c3c9d1"/>
+  <!-- flow diagram -->
+  <g fill="none" stroke="#aab1bc" stroke-width="1.5" stroke-dasharray="5 6">
+    <path d="M753 277C790 340 790 420 778 463"/>
+    <path d="M803 480C880 470 940 450 970 430"/>
+    <path d="M1100 380C1180 340 1240 300 1285 268"/>
+    <path d="M1302 277C1330 350 1330 420 1307 475"/>
+    <path d="M1000 470C960 510 930 560 925 595"/>
+    <path d="M1080 470C1120 510 1150 560 1160 595"/>
+  </g>
+  <circle cx="1039" cy="412" r="76" fill="#e4e7eb" stroke="#7b8491" stroke-width="2"/>
+  <circle cx="1039" cy="412" r="56" fill="none" stroke="#aab1bc" stroke-width="1.5"/>
+  <rect x="1004" y="398" width="70" height="16" rx="3" fill="#9aa2ae"/><rect x="1009" y="422" width="60" height="10" rx="3" fill="#c3c9d1"/>
+  <g fill="#f3f5f7" stroke="#7b8491" stroke-width="1.5">
+    <circle cx="753" cy="252" r="25"/><circle cx="1302" cy="252" r="25"/><circle cx="778" cy="488" r="25"/>
+    <circle cx="1307" cy="500" r="25"/><circle cx="910" cy="618" r="25"/><circle cx="1175" cy="618" r="25"/>
+  </g>
+  <g fill="#c3c9d1">
+    <rect x="723" y="190" width="60" height="12" rx="3"/><rect x="1262" y="190" width="80" height="12" rx="3"/>
+    <rect x="743" y="523" width="70" height="12" rx="3"/><rect x="1272" y="535" width="70" height="12" rx="3"/>
+    <rect x="870" y="654" width="80" height="12" rx="3"/><rect x="1135" y="654" width="80" height="12" rx="3"/>
+  </g>
+  <text x="1120" y="330" fill="#7b8491">animated settlement loop</text>
+  <!-- event feed -->
+  <g fill="#9aa2ae"><rect x="687" y="742" width="8" height="8"/><rect x="687" y="772" width="8" height="8"/><rect x="687" y="802" width="8" height="8"/></g>
+  <g fill="#c3c9d1"><rect x="705" y="740" width="286" height="12" rx="3"/><rect x="705" y="770" width="234" height="12" rx="3"/><rect x="705" y="800" width="228" height="12" rx="3"/></g>
+  <rect x="687" y="836" width="524" height="10" rx="3" fill="#d3d8de"/>
+</svg>

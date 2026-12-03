@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 1480" font-family="ui-monospace, monospace" font-size="13">
+  <!-- Low-fidelity wireframe of the DukaPay Kingdom layer, redrawn for this case study -->
+  <rect width="1440" height="1480" fill="#f3f5f7"/>
+  <rect x="72" y="64" width="44" height="44" rx="8" fill="#aab1bc"/><rect x="130" y="74" width="128" height="24" rx="4" fill="#c3c9d1"/>
+  <rect x="72" y="128" width="262" height="34" rx="5" fill="#9aa2ae"/>
+  <g fill="#c3c9d1"><rect x="72" y="184" width="620" height="12" rx="3"/><rect x="72" y="206" width="600" height="12" rx="3"/><rect x="72" y="228" width="240" height="12" rx="3"/></g>
+  <g fill="none" stroke="#aab1bc" stroke-width="1.5">
+    <rect x="766" y="144" width="92" height="46" rx="6"/><rect x="868" y="144" width="92" height="46" rx="6"/><rect x="970" y="144" width="92" height="46" rx="6"/>
+    <rect x="1072" y="144" width="92" height="46" rx="6"/><rect x="1174" y="144" width="92" height="46" rx="6"/><rect x="1276" y="144" width="92" height="46" rx="6"/>
+  </g>
+  <text x="766" y="216" fill="#7b8491">6 tokens: ink, surface, rank, line, progress, muted</text>
+  <path d="M72 277.5H1368" stroke="#d3d8de"/>
+  <!-- score card -->
+  <rect x="72" y="318" width="420" height="406" rx="16" fill="none" stroke="#aab1bc" stroke-width="1.5"/>
+  <rect x="101" y="350" width="104" height="12" rx="3" fill="#c3c9d1"/>
+  <circle cx="282" cy="498" r="100" fill="none" stroke="#d3d8de" stroke-width="18"/>
+  <path d="M282 398A100 100 0 1 1 182 495" fill="none" stroke="#7b8491" stroke-width="18" stroke-linecap="round"/>
+  <rect x="244" y="470" width="78" height="38" rx="5" fill="#9aa2ae"/><rect x="258" y="519" width="48" height="10" rx="3" fill="#c3c9d1"/>
+  <rect x="167" y="632" width="92" height="28" rx="14" fill="none" stroke="#9aa2ae" stroke-width="1.5"/><rect x="269" y="632" width="128" height="28" rx="14" fill="none" stroke="#9aa2ae" stroke-width="1.5"/>
+  <rect x="162" y="680" width="240" height="12" rx="3" fill="#d3d8de"/>
+  <text x="101" y="760" fill="#7b8491">score ring = primary moment</text>
+  <!-- quest log -->
+  <rect x="516" y="318" width="852" height="406" rx="16" fill="none" stroke="#aab1bc" stroke-width="1.5"/>
+  <rect x="545" y="350" width="98" height="20" rx="4" fill="#9aa2ae"/><rect x="1273" y="354" width="66" height="12" rx="3" fill="#c3c9d1"/>
+  <g>
+    <path d="M545 389.5H1339M545 482.5H1339M545 575.5H1339" stroke="#d3d8de"/>
+    <g fill="#d3d8de"><rect x="545" y="406" width="44" height="44" rx="8"/><rect x="545" y="499" width="44" height="44" rx="8"/><rect x="545" y="592" width="44" height="44" rx="8"/></g>
+    <g fill="#9aa2ae"><rect x="605" y="412" width="160" height="14" rx="3"/><rect x="605" y="505" width="188" height="14" rx="3"/><rect x="605" y="598" width="237" height="14" rx="3"/></g>
+    <g fill="#e4e7eb"><rect x="605" y="437" width="646" height="7" rx="3.5"/><rect x="605" y="530" width="651" height="7" rx="3.5"/><rect x="605" y="623" width="643" height="7" rx="3.5"/></g>
+    <g fill="#7b8491"><rect x="605" y="437" width="426" height="7" rx="3.5"/><rect x="605" y="530" width="651" height="7" rx="3.5"/><rect x="605" y="623" width="257" height="7" rx="3.5"/></g>
+    <g fill="none" stroke="#9aa2ae" stroke-width="1.5"><rect x="1267" y="415" width="72" height="26" rx="13"/><rect x="1273" y="508" width="66" height="26" rx="13"/><rect x="1265" y="601" width="74" height="26" rx="13"/></g>
+  </g>
+  <!-- tier roadmap -->
+  <rect x="72" y="775" width="134" height="20" rx="4" fill="#9aa2ae"/>
+  <g fill="none" stroke-width="1.5">
+    <rect x="72" y="819" width="420" height="100" rx="10" stroke="#aab1bc"/>
+    <rect x="509" y="819" width="421" height="100" rx="10" stroke="#7b8491" stroke-width="2.5"/>
+    <rect x="947" y="819" width="421" height="100" rx="10" stroke="#aab1bc" stroke-dasharray="5 5"/>
+  </g>
+  <g fill="#9aa2ae"><rect x="95" y="843" width="104" height="18" rx="3"/><rect x="532" y="843" width="96" height="18" rx="3"/><rect x="970" y="843" width="82" height="18" rx="3"/></g>
+  <g fill="#c3c9d1"><rect x="95" y="880" width="268" height="10" rx="3"/><rect x="532" y="880" width="324" height="10" rx="3"/><rect x="970" y="880" width="330" height="10" rx="3"/></g>
+  <text x="1150" y="950" fill="#7b8491">locked = dashed</text>
+  <!-- bottom row -->
+  <rect x="72" y="968" width="444" height="307" rx="16" fill="none" stroke="#aab1bc" stroke-width="1.5"/>
+  <rect x="101" y="998" width="68" height="16" rx="3" fill="#9aa2ae"/>
+  <rect x="101" y="1034" width="137" height="48" rx="8" fill="#7b8491"/><rect x="250" y="1034" width="174" height="48" rx="8" fill="none" stroke="#7b8491" stroke-width="1.5"/>
+  <rect x="101" y="1094" width="97" height="48" rx="8" fill="#c3c9d1"/>
+  <rect x="101" y="1160" width="384" height="10" rx="3" fill="#d3d8de"/>
+  <rect x="540" y="968" width="444" height="307" rx="16" fill="none" stroke="#aab1bc" stroke-width="1.5"/>
+  <rect x="569" y="998" width="120" height="16" rx="3" fill="#9aa2ae"/>
+  <g fill="none" stroke="#9aa2ae" stroke-width="1.5"><rect x="574" y="1034" width="62" height="62" rx="12"/><rect x="660" y="1034" width="62" height="62" rx="12"/><rect x="746" y="1034" width="62" height="62" rx="12"/><rect x="832" y="1034" width="62" height="62" rx="12" stroke-dasharray="4 4"/></g>
+  <g fill="#c3c9d1"><rect x="580" y="1108" width="50" height="10" rx="3"/><rect x="666" y="1108" width="50" height="10" rx="3"/><rect x="752" y="1108" width="50" height="10" rx="3"/><rect x="842" y="1108" width="42" height="10" rx="3"/></g>
+  <rect x="1008" y="968" width="360" height="73" rx="12" fill="none" stroke="#aab1bc" stroke-width="1.5"/>
+  <rect x="1027" y="985" width="40" height="40" rx="8" fill="#d3d8de"/><rect x="1081" y="990" width="58" height="14" rx="3" fill="#9aa2ae"/><rect x="1081" y="1012" width="118" height="10" rx="3" fill="#c3c9d1"/>
+  <rect x="1008" y="1056" width="360" height="219" rx="16" fill="none" stroke="#7b8491" stroke-width="1.5"/>
+  <rect x="1033" y="1084" width="60" height="12" rx="3" fill="#c3c9d1"/><rect x="1033" y="1110" width="276" height="26" rx="4" fill="#9aa2ae"/>
+  <rect x="1033" y="1154" width="294" height="10" rx="3" fill="#d3d8de"/><rect x="1033" y="1174" width="180" height="10" rx="3" fill="#d3d8de"/>
+  <rect x="1033" y="1207" width="101" height="44" rx="8" fill="#7b8491"/>
+  <text x="1008" y="1310" fill="#7b8491">level-up modal, one action</text>
+</svg>
