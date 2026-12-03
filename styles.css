@@ -471,6 +471,31 @@ ul, ol { padding: 0; list-style: none; }
 .footer-brand { display: inline-flex; align-items: center; gap: 10px; }
 .footer .brand-mark { color: var(--band-fg); width: 24px; height: 17px; }
 
+/* ---------- Back to top ---------- */
+.to-top {
+  position: fixed; right: 24px; bottom: 24px; z-index: 40;
+  display: grid; place-items: center; width: 48px; height: 48px; border-radius: 50%;
+  background: var(--surface); color: var(--fg); border: 1px solid var(--line-strong); box-shadow: var(--float);
+  opacity: 0; transform: translateY(16px) scale(0.9); pointer-events: none;
+  transition: opacity var(--mid) var(--ease), transform var(--mid) var(--ease), background-color var(--fast) var(--ease), color var(--fast) var(--ease);
+}
+.to-top.is-shown { opacity: 1; transform: none; pointer-events: auto; }
+.to-top:active { transform: scale(0.94); }
+.to-top > svg { grid-area: 1 / 1; }
+.to-top-arrow { width: 18px; height: 18px; transition: transform var(--mid) var(--ease); }
+.to-top-ring { width: 48px; height: 48px; transform: rotate(-90deg); }
+.to-top-ring circle {
+  fill: none; stroke: var(--accent); stroke-width: 2.5; stroke-linecap: round;
+  stroke-dasharray: 100; stroke-dashoffset: calc(100 - var(--progress, 0) * 100);
+}
+@media (hover: hover) and (pointer: fine) {
+  .to-top:hover { background: var(--accent); color: var(--on-accent); }
+  .to-top:hover .to-top-arrow { transform: translateY(-2px); }
+}
+@media (max-width: 480px) { .to-top { right: 16px; bottom: 16px; } }
+.footer-inner { padding-right: 88px; }
+@media (max-width: 480px) { .footer-inner { padding-right: 24px; padding-bottom: 80px; } }
+
 /* ---------- Lightbox ---------- */
 .lightbox {
   width: min(1400px, 94vw); max-height: 92vh; padding: 0; border: 0; border-radius: 14px; background: transparent; overflow: visible;

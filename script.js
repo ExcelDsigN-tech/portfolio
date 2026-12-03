@@ -189,6 +189,21 @@ document.addEventListener("DOMContentLoaded", () => {
     }
   });
 
+  /* ---------- Back to top: shows after the hero, ring tracks scroll progress ---------- */
+  const toTop = document.getElementById("to-top");
+  const updateToTop = () => {
+    const max = document.documentElement.scrollHeight - innerHeight;
+    toTop.classList.toggle("is-shown", scrollY > innerHeight * 0.8);
+    toTop.style.setProperty("--progress", max > 0 ? Math.min(1, scrollY / max).toFixed(3) : 0);
+  };
+  addEventListener("scroll", updateToTop, { passive: true });
+  updateToTop();
+  toTop.addEventListener("click", (e) => {
+    e.preventDefault();
+    scrollTo({ top: 0, behavior: reduce ? "auto" : "smooth" });
+    document.querySelector(".brand").focus({ preventScroll: true });
+  });
+
   /* ---------- Lightbox ---------- */
   const lightbox = document.getElementById("lightbox");
   const lightboxImg = document.getElementById("lightbox-img");
