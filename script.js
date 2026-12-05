@@ -8,6 +8,12 @@ document.addEventListener("DOMContentLoaded", () => {
   const syncToggle = () =>
     toggle.setAttribute("aria-label", root.dataset.theme === "dark" ? "Switch to light mode" : "Switch to dark mode");
   syncToggle();
+  // Follow the system setting live, until the visitor picks a theme themselves
+  matchMedia("(prefers-color-scheme: light)").addEventListener("change", (e) => {
+    try { if (localStorage.getItem("theme")) return; } catch (_) {}
+    root.dataset.theme = e.matches ? "light" : "dark";
+    syncToggle();
+  });
   toggle.addEventListener("click", (e) => {
     const next = root.dataset.theme === "dark" ? "light" : "dark";
     const apply = () => {
